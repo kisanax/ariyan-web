@@ -24,14 +24,14 @@ const navItems = [
   { label: "Beranda", href: "/", icon: Home, desc: "Halaman utama & keunggulan" },
   { label: "Tentang Kami", href: "/about", icon: Building2, desc: "Profil, visi & komitmen" },
   { label: "Katalog Produk", href: "/produk", icon: Package, desc: "Alat lab, alkes & BMHP" },
-  { label: "Layanan", href: "/services", icon: Wrench, desc: "Service, LIS & SIM RS" },
+  { label: "Layanan", href: "/services", icon: Wrench, desc: "Service, LIS & ARIYAN PACS" },
   { label: "Kontak & Lokasi", href: "/contact", icon: Phone, desc: "Alamat & WhatsApp sales" },
 ];
 
 const serviceLinks = [
   { label: "Service & Kalibrasi", href: "/services/service-kalibrasi" },
   { label: "Laboratory Information System", href: "/services/lis" },
-  { label: "SIM RS", href: "/services/sim-rs" },
+  { label: "ARIYAN PACS", href: "/services/pacs" },
 ];
 
 export default function MobileNav() {
@@ -110,7 +110,7 @@ export default function MobileNav() {
                     >
                       <span className="flex items-center gap-3.5">
                         <span className={cn("flex h-10 w-10 items-center justify-center rounded-xl", isActive ? "bg-white/20" : "bg-ink-100 text-ink-600")}><Wrench className="h-5 w-5" /></span>
-                        <span className="flex flex-col"><span className="text-[15px] font-bold">Layanan</span><span className={cn("mt-0.5 text-[11px]", isActive ? "text-white/80" : "text-ink-500")}>Service, LIS &amp; SIM RS</span></span>
+                        <span className="flex flex-col"><span className="text-[15px] font-bold">Layanan</span><span className={cn("mt-0.5 text-[11px]", isActive ? "text-white/80" : "text-ink-500")}>Service, LIS &amp; ARIYAN PACS</span></span>
                       </span>
                       <ChevronDown className={cn("h-4 w-4 transition-transform", servicesOpen && "rotate-180")} />
                     </button>

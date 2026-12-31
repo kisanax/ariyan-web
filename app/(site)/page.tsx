@@ -1,3 +1,4 @@
+import PacsHighlight from "@/components/PacsHighlight";
 import Link from "next/link";
 import Image from "next/image";
 import { getProducts, urlFor } from "@/lib/sanity";
@@ -149,7 +150,7 @@ export default async function HomePage() {
             {[
               { title: "Service & Kalibrasi", description: "Perawatan, perbaikan, pengujian, dan kalibrasi alat kesehatan.", href: "/services/service-kalibrasi" },
               { title: "Laboratory Information System", description: "Integrasi alat, sampel, hasil, dan laporan laboratorium.", href: "/services/lis" },
-              { title: "SIM RS", description: "Sistem informasi untuk operasional rumah sakit yang terintegrasi.", href: "/services/sim-rs" },
+              { title: "ARIYAN PACS", description: "Simpan, kelola, dan kirim gambar radiologi secara digital.", href: "/services/pacs" },
             ].map((service) => (
               <Link key={service.href} href={service.href} className="group rounded-2xl border border-sky-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-brand/30 hover:shadow-lg">
                 <h3 className="font-bold text-ink-900 group-hover:text-brand">{service.title}</h3>
@@ -171,6 +172,8 @@ export default async function HomePage() {
           </div>
         </div>
       </RevealSection>
+
+      <PacsHighlight />
 
       {/* Principal & Brand Partners */}
       <RevealSection className="border-t border-ink-100 py-14">

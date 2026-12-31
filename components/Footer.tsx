@@ -7,7 +7,7 @@ const companyLinks = [
   { label: "Produk", href: "/produk" },
   { label: "Service & Kalibrasi", href: "/services/service-kalibrasi" },
   { label: "Laboratory Information System", href: "/services/lis" },
-  { label: "SIM RS", href: "/services/sim-rs" },
+  { label: "ARIYAN PACS", href: "/services/pacs" },
   { label: "Kontak", href: "/contact" },
 ];
 
